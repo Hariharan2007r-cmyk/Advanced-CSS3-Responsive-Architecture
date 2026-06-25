@@ -1,0 +1,190 @@
+:root{
+    --bg:#ffffff;
+    --text:#222;
+    --card:#f4f4f4;
+    --primary:#2563eb;
+}
+
+.dark-mode{
+    --bg:#121212;
+    --text:#ffffff;
+    --card:#1f1f1f;
+    --primary:#4f9dff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Segoe UI',sans-serif;
+    transition:0.3s;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:var(--card);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.navbar{
+    display:flex;
+    gap:20px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:var(--text);
+    font-weight:500;
+}
+
+#theme-toggle{
+    border:none;
+    padding:10px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.hero{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:30px;
+    align-items:center;
+    padding:60px 8%;
+    text-align:center;
+}
+
+.hero-image img{
+    width:250px;
+    border-radius:50%;
+}
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero span{
+    color:var(--primary);
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 24px;
+    background:var(--primary);
+    color:white;
+    text-decoration:none;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.about,
+.skills,
+.projects,
+.contact{
+    padding:70px 8%;
+}
+
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:var(--card);
+    padding:25px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:600px;
+    margin:auto;
+}
+
+input,
+textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:var(--card);
+}
+
+/* Tablet */
+
+@media(min-width:768px){
+
+.hero{
+    grid-template-columns:1fr 1fr;
+    text-align:left;
+}
+
+.hero-image{
+    text-align:right;
+}
+}
+
+/* Desktop */
+
+@media(min-width:1024px){
+
+.hero h1{
+    font-size:3.5rem;
+}
+
+.navbar{
+    gap:30px;
+}
+}
